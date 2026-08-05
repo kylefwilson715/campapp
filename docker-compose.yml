@@ -1,0 +1,62 @@
+# Docker Compose — the conductor.
+#
+# Describes all three containers, how they connect, and what order they start
+# in. One command runs the whole app:  docker compose up
+#
+# The three "services" below each become a container. They share a private
+# network where they can reach each other by service name (db, backend,
+# frontend).
+
+services:
+  # ---- PostgreSQL database ----
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: campapp
+      POSTGRES_USER: campapp
+      POSTGRES_PASSWORD: campapp
+    # Any .sql file dropped in this special folder is run automatically the
+    # FIRST time the database initializes — so schema, seed data, and the
+    # migration all load with no manual psql step. Files run in alphabetical
+    # order, which is why they're numbered.
+    volumes:
+      - ./database/docker-init:/docker-entrypoint-initdb.d
+      - db_data:/var/lib/postgresql/data
+    # A healthcheck so the backend can wait until the DB is actually ready to
+    # accept connections, not just "started."
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U campapp"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # ---- Flask backend ----
+  backend:
+    build: ./backend
+    environment:
+      DB_HOST: db          # <-- the service name above; Docker DNS resolves it
+      DB_PORT: 5432
+      DB_NAME: campapp
+      DB_USER: campapp
+      DB_PASSWORD: campapp
+      PORT: 5001
+      DEBUG: "False"
+    # Don't start the backend until the database reports healthy.
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # ---- React frontend (built + served by nginx) ----
+  frontend:
+    build: ./frontend
+    ports:
+      # host:container — visit http://localhost:5173 in your browser, nginx
+      # serves on 80 inside the container.
+      - "5173:80"
+    depends_on:
+      - backend
+
+# Named volume so your data survives `docker compose down` and restarts.
+# (Delete it with `docker compose down -v` if you want a clean database.)
+volumes:
+  db_data:

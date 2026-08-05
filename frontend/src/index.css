@@ -1,0 +1,56 @@
+:root {
+  /* Palette — aged topographic map paper + deep evergreen field guide */
+  --paper: #e7e4d8;
+  --paper-panel: #ddd9cb;
+  --ink: #23291f;
+  --spruce: #2c4a3a;
+  --spruce-deep: #1c3227;
+  --bark: #7a6a52;
+  --blaze: #c6742e;      /* trail-blaze amber — interactive elements only */
+  --slate: #5e7c88;      /* dusty blue — clear-sky / water signal */
+  --moss: #6e7b4b;       /* muted olive — good-conditions signal */
+  --line: rgba(35, 41, 31, 0.18);
+  --line-strong: rgba(35, 41, 31, 0.32);
+
+  /* Type roles */
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-data: 'Space Mono', ui-monospace, monospace;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--paper);
+  /* faint contour-line texture, like a topo map */
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent 0,
+    transparent 38px,
+    rgba(35, 41, 31, 0.03) 38px,
+    rgba(35, 41, 31, 0.03) 39px
+  );
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}

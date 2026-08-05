@@ -1,0 +1,666 @@
+/* ---- layout shell ---- */
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+}
+
+/* ---- masthead ---- */
+.masthead {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 24px;
+}
+
+.masthead-mark {
+  font-size: 40px;
+  line-height: 1;
+  color: var(--spruce);
+  margin-top: 2px;
+}
+
+.masthead-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 40px;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--spruce-deep);
+}
+
+.masthead-sub {
+  margin: 6px 0 0;
+  max-width: 52ch;
+  color: var(--bark);
+  font-size: 15px;
+}
+
+/* ---- controls ---- */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 20px;
+  margin: 28px 0 8px;
+  padding: 20px;
+  background: var(--paper-panel);
+  border: 1px solid var(--line);
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.control-wide {
+  flex: 1 1 240px;
+}
+
+.control-label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--spruce);
+}
+
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.slider-row input[type='range'] {
+  flex: 1;
+  accent-color: var(--blaze);
+}
+
+.slider-value {
+  min-width: 62px;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.num {
+  width: 88px;
+  padding: 8px 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.num:focus,
+.slider-row input:focus-visible {
+  outline: 2px solid var(--blaze);
+  outline-offset: 1px;
+}
+
+.control-check {
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  padding-bottom: 8px;
+}
+
+.check input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--spruce);
+}
+
+.search-btn {
+  margin-left: auto;
+  padding: 11px 22px;
+  background: var(--spruce);
+  color: var(--paper);
+  border: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.search-btn:hover {
+  background: var(--spruce-deep);
+}
+
+.search-btn:disabled {
+  background: var(--bark);
+  cursor: default;
+}
+
+/* ---- results ---- */
+.results {
+  margin-top: 32px;
+}
+
+.note {
+  color: var(--bark);
+  font-size: 15px;
+  max-width: 56ch;
+}
+
+.note-error {
+  color: var(--blaze);
+}
+
+.results-count {
+  font-size: 13px;
+  color: var(--spruce);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 16px;
+}
+
+.card-grid {
+  display: grid;
+  gap: 16px;
+}
+
+/* ---- card ---- */
+.card {
+  position: relative;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  padding: 20px 22px 16px 26px;
+}
+
+.card-spine {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--spruce);
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.card-eyebrow {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bark);
+  display: flex;
+  gap: 6px;
+}
+
+.card-eyebrow .dot {
+  color: var(--line-strong);
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 21px;
+  letter-spacing: -0.01em;
+  margin: 3px 0 0;
+  color: var(--spruce-deep);
+}
+
+.card-drive {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.card-drive .data {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blaze);
+}
+
+.card-drive .unit {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bark);
+}
+
+.card-readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 16px 0 4px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+
+.readout-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.readout-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bark);
+}
+
+.readout-value {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+/* ---- expandable forecast ---- */
+.forecast {
+  margin-top: 14px;
+  border-top: 1px dashed var(--line);
+  padding-top: 8px;
+}
+
+.forecast-row {
+  display: grid;
+  grid-template-columns: 130px 64px 1fr;
+  gap: 10px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.forecast-row:last-child {
+  border-bottom: none;
+}
+
+.forecast-when {
+  font-weight: 600;
+  color: var(--spruce);
+}
+
+.forecast-temp {
+  color: var(--blaze);
+  font-weight: 700;
+}
+
+.forecast-desc {
+  color: var(--ink);
+}
+
+/* ---- card footer ---- */
+.card-foot {
+  display: flex;
+  gap: 20px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--slate);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.link-btn.blaze {
+  color: var(--blaze);
+  margin-left: auto;
+}
+
+/* ---- responsive ---- */
+@media (max-width: 560px) {
+  .page {
+    padding: 32px 16px 64px;
+  }
+  .masthead-title {
+    font-size: 32px;
+  }
+  .search-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+  .control-check {
+    justify-content: flex-start;
+  }
+  .forecast-row {
+    grid-template-columns: 110px 54px 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+/* ---- results bar + view toggle ---- */
+.results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.results-bar .results-count {
+  margin: 0;
+}
+
+.view-toggle {
+  display: flex;
+  border: 1px solid var(--line-strong);
+}
+
+.toggle {
+  background: var(--paper);
+  border: none;
+  padding: 6px 16px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--bark);
+  cursor: pointer;
+}
+
+.toggle + .toggle {
+  border-left: 1px solid var(--line-strong);
+}
+
+.toggle.on {
+  background: var(--spruce);
+  color: var(--paper);
+}
+
+/* ---- map ---- */
+.map-wrap {
+  border: 1px solid var(--line-strong);
+}
+
+.map {
+  height: 520px;
+  width: 100%;
+}
+
+/* colored circle pins */
+.pin-dot {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--paper);
+  box-shadow: 0 0 0 1px rgba(35, 41, 31, 0.4);
+}
+
+/* nudge Leaflet popups toward the app's type */
+.leaflet-popup-content {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+@media (max-width: 560px) {
+  .map {
+    height: 400px;
+  }
+}
+
+/* ---- alert chips ---- */
+.alert-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.alert-chip {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blaze);
+  background: rgba(198, 116, 46, 0.12);
+  border: 1px solid var(--blaze);
+  padding: 3px 9px;
+}
+
+.popup-alert {
+  color: #b5531f;
+  font-weight: 600;
+}
+
+/* ---- date window control ---- */
+.control-dates {
+  flex: 1 1 260px;
+}
+
+.date-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.date {
+  padding: 7px 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.date:focus {
+  outline: 2px solid var(--blaze);
+  outline-offset: 1px;
+}
+
+.date-sep {
+  color: var(--bark);
+}
+
+.date-hint {
+  font-size: 11px;
+  color: var(--bark);
+  margin-top: 2px;
+}
+
+/* ---- fire rules line ---- */
+.fire-rules {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  background: rgba(35, 41, 31, 0.03);
+  font-size: 13px;
+}
+
+.fire-rules.loading {
+  color: var(--bark);
+  font-style: italic;
+}
+
+.fr-mark {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.fr-head {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* active campfire ban — the one that changes your packing list */
+.fire-rules.ban {
+  border-color: var(--blaze);
+  background: rgba(198, 116, 46, 0.09);
+}
+.fire-rules.ban .fr-head {
+  color: #a8541c;
+}
+
+/* no order found */
+.fire-rules.clear .fr-head {
+  color: var(--moss);
+}
+
+/* couldn't determine — visibly uncertain, never a false all-clear */
+.fire-rules.unsure {
+  border-style: dashed;
+  border-color: var(--bark);
+}
+.fire-rules.unsure .fr-head {
+  color: var(--bark);
+}
+
+/* state forests — handoff, not a verdict */
+.fire-rules.link-out {
+  border-style: dashed;
+  border-color: var(--slate);
+}
+.fire-rules.link-out .fr-head {
+  color: var(--slate);
+  text-decoration: none;
+}
+.fire-rules.link-out .fr-head:hover {
+  text-decoration: underline;
+}
+
+.fr-window {
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.fr-note {
+  flex-basis: 100%;
+  color: var(--bark);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.fr-src {
+  margin-left: auto;
+  color: var(--slate);
+  font-size: 11px;
+  text-decoration: none;
+}
+.fr-src:hover {
+  text-decoration: underline;
+}
+
+/* ---- coverage note ---- */
+.coverage-note {
+  margin: 0 0 14px;
+  padding: 9px 12px;
+  border-left: 3px solid var(--slate);
+  background: rgba(94, 124, 136, 0.07);
+  color: var(--bark);
+  font-size: 12px;
+  line-height: 1.5;
+  max-width: 68ch;
+}
+
+/* ---- active fire line ---- */
+.active-fire {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.af-mark {
+  font-size: 11px;
+  line-height: 1;
+}
+
+.af-head {
+  font-family: var(--font-display);
+  font-weight: 700;
+  flex: 1;
+}
+
+.af-src {
+  color: var(--slate);
+  font-size: 11px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.af-src:hover {
+  text-decoration: underline;
+}
+
+/* major — large/uncontained fire nearby. The one warning that matters. */
+.active-fire.major {
+  border-color: #b5331f;
+  background: rgba(181, 51, 31, 0.10);
+}
+.active-fire.major .af-head,
+.active-fire.major .af-mark {
+  color: #8f2617;
+}
+
+/* notable — mid-size or active */
+.active-fire.notable {
+  border-color: var(--blaze);
+  background: rgba(198, 116, 46, 0.08);
+}
+.active-fire.notable .af-head,
+.active-fire.notable .af-mark {
+  color: #a8541c;
+}
+
+/* minor — small starts, informational */
+.active-fire.minor {
+  border-style: dashed;
+  border-color: var(--bark);
+}
+.active-fire.minor .af-head {
+  color: var(--bark);
+  font-weight: 600;
+}
+
+.active-fire.unsure {
+  border-style: dashed;
+  border-color: var(--bark);
+  color: var(--bark);
+  font-style: italic;
+}
+
+/* upcoming ban — exists but starts in the future. Forward-looking amber,
+   distinct from the active-ban red. */
+.fire-rules.upcoming {
+  border-color: #b5872e;
+  background: rgba(198, 158, 46, 0.10);
+}
+.fire-rules.upcoming .fr-head {
+  color: #8a6516;
+}

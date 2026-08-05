@@ -1,0 +1,76 @@
+CAMPING REGIONS - OREGON & WASHINGTON
+Within 5 hours of Portland, OR
+
+NATIONAL FORESTS - OREGON
+1. Mount Hood National Forest
+   Coordinates: 45.227, -121.839
+   Drive time: 1.5 hours
+
+2. Willamette National Forest
+   Coordinates: 44.105, -122.176
+   Drive time: 2 hours
+
+3. Deschutes National Forest
+   Coordinates: 43.918, -121.353
+   Drive time: 3 hours
+
+4. Siuslaw National Forest (Coast)
+   Coordinates: 44.3, -123.9
+   Drive time: 2 hours
+
+5. Umpqua National Forest
+   Coordinates: 43.3, -122.4
+   Drive time: 3.5 hours
+
+6. Ochoco National Forest
+   Coordinates: 44.3, -120.1
+   Drive time: 4 hours
+
+7. Rogue River-Siskiyou National Forest (north section)
+   Coordinates: 42.6, -122.7
+   Drive time: 4.5-5 hours
+
+
+NATIONAL FORESTS - WASHINGTON
+8. Gifford Pinchot National Forest
+   Coordinates: 46.166, -121.814
+   Drive time: 2.5 hours
+
+9. Olympic National Forest
+   Coordinates: 47.8, -123.5
+   Drive time: 4 hours
+
+10. Mount Baker-Snoqualmie National Forest (south)
+    Coordinates: 47.2, -121.6
+    Drive time: 3.5 hours
+
+
+STATE FORESTS - OREGON
+11. Tillamook State Forest
+    Coordinates: 45.539, -123.289
+    Drive time: 1 hour
+
+12. Clatsop State Forest
+    Coordinates: 46.0, -123.5
+    Drive time: 1.5 hours
+
+13. Santiam State Forest
+    Coordinates: 44.7, -122.3
+    Drive time: 2 hours
+
+14. Elliott State Forest
+    Coordinates: 43.4, -124.0
+    Drive time: 4 hours
+
+
+STATE FORESTS - WASHINGTON
+15. Capitol Forest
+    Coordinates: 46.9, -123.0
+    Drive time: 2.5 hours
+
+16. Tahuya State Forest
+    Coordinates: 47.4, -123.1
+    Drive time: 3 hours
+
+
+TOTAL: 16 regions
